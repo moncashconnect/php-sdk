@@ -2,6 +2,7 @@
     "name": "moncashconnect/php-sdk",
     "description": "PHP SDK for MonCashConnect — independent MonCash payment integration platform for Haiti.",
     "type": "library",
+    "version": "1.1.0",
     "keywords": ["moncash", "haiti", "payment", "mobile-money", "sdk"],
     "homepage": "https://moncashconnect.com",
     "license": "MIT",
